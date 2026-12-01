@@ -1,14 +1,9 @@
 {
- "ts": "2026-12-01T19:53:18.493Z",
- "source": "dashboard",
+ "ts": "2026-12-01T19:54:51.460Z",
  "current": "",
  "busy": false,
  "free_gb": 23,
  "blender_procs": 0,
- "cpu": 53,
- "gpu": 6,
- "mem_free_pct": 82,
- "progress": null,
  "done": [
   "2774-fetch-ref",
   "2773-blender-check",
@@ -102,6 +97,5 @@
    "at": "2026-11-23T13:35:01.022Z"
   },
   "updated": "2026-11-23T13:35:01.022Z"
- },
- "queue": []
+ }
 }
