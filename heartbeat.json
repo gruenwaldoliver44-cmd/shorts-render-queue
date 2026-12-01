@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-01T22:25:19.135Z",
+ "ts": "2026-12-01T22:27:19.194Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
  "free_gb": 24,
  "blender_procs": 0,
- "cpu": 3,
- "gpu": 1,
- "mem_free_pct": 81,
+ "cpu": 12,
+ "gpu": 38,
+ "mem_free_pct": 80,
  "progress": null,
  "done": [
   "2774-fetch-ref",
