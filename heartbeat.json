@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T22:10:10.978Z",
+ "ts": "2026-12-10T22:12:11.037Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
@@ -7,7 +7,7 @@
  "blender_procs": 0,
  "cpu": 27,
  "gpu": 0,
- "mem_free_pct": 63,
+ "mem_free_pct": 66,
  "progress": null,
  "done": [
   "2774-fetch-ref",
