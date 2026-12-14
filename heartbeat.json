@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-14T00:10:54.707Z",
+ "ts": "2026-12-14T00:12:54.689Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
  "free_gb": 19,
  "blender_procs": 0,
- "cpu": 8,
- "gpu": 16,
- "mem_free_pct": 65,
+ "cpu": 17,
+ "gpu": 25,
+ "mem_free_pct": 64,
  "progress": null,
  "done": [
   "2774-fetch-ref",
@@ -103,8 +103,5 @@
   },
   "updated": "2026-11-23T13:35:01.022Z"
  },
- "queue": [
-  "2650-ki2-render",
-  "2714-euv-encode"
- ]
+ "queue": []
 }
