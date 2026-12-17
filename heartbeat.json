@@ -1,14 +1,9 @@
 {
- "ts": "2026-12-17T18:14:21.244Z",
- "source": "dashboard",
+ "ts": "2026-12-17T18:15:53.492Z",
  "current": "",
  "busy": false,
  "free_gb": 34,
  "blender_procs": 0,
- "cpu": 6,
- "gpu": 1,
- "mem_free_pct": 72,
- "progress": null,
  "done": [
   "2774-fetch-ref",
   "2773-blender-check",
@@ -102,13 +97,5 @@
    "at": "2026-11-23T13:35:01.022Z"
   },
   "updated": "2026-11-23T13:35:01.022Z"
- },
- "queue": [
-  "2576-ct5-stills1",
-  "2634-sears-upload3",
-  "2674-bk2-render",
-  "2674-wk-mux2",
-  "2681-fe-render",
-  "2701-euv-bksearch"
- ]
+ }
 }
