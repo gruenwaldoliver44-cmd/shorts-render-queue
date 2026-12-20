@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-20T18:17:31.829Z",
+ "ts": "2026-12-20T18:19:31.809Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
- "free_gb": 39,
+ "free_gb": 40,
  "blender_procs": 0,
  "cpu": 4,
  "gpu": 0,
