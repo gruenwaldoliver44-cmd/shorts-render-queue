@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-20T22:31:32.201Z",
+ "ts": "2026-12-20T22:33:32.174Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
  "free_gb": 40,
  "blender_procs": 0,
  "cpu": 3,
- "gpu": 1,
+ "gpu": 0,
  "mem_free_pct": 64,
  "progress": null,
  "done": [
