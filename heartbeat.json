@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-24T08:58:01.272Z",
+ "ts": "2026-12-24T09:00:01.296Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
- "free_gb": 39,
+ "free_gb": 40,
  "blender_procs": 0,
  "cpu": 4,
- "gpu": 1,
+ "gpu": 0,
  "mem_free_pct": 83,
  "progress": null,
  "done": [
@@ -103,21 +103,5 @@
   },
   "updated": "2026-11-23T13:35:01.022Z"
  },
- "queue": [
-  "2501-ct-bank390-v1",
-  "2502-ct-bank390-v2",
-  "2541-mt-faceid-v1",
-  "2574-mc4-stills3",
-  "2575-ft4-stills3",
-  "2610-peloton-film1",
-  "2636-tupper-film1",
-  "2650-ki2-render",
-  "2673-bk2-render",
-  "2674-bk2-render",
-  "2674-wk-mux2",
-  "2681-fe-render",
-  "2701-euv-bksearch",
-  "2703-euv-bksearch2",
-  "2714-euv-encode"
- ]
+ "queue": []
 }
