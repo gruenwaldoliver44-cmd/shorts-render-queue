@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T07:20:06.532Z",
+ "ts": "2026-12-25T07:22:06.523Z",
  "source": "dashboard",
  "current": "",
  "busy": false,
@@ -103,5 +103,10 @@
   },
   "updated": "2026-11-23T13:35:01.022Z"
  },
- "queue": []
+ "queue": [
+  "2501-ct-bank390-v1",
+  "2636-tupper-film1",
+  "2650-ki2-render",
+  "2714-euv-encode"
+ ]
 }
