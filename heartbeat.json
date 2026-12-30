@@ -1,14 +1,9 @@
 {
- "ts": "2026-12-30T13:13:21.519Z",
- "source": "dashboard",
+ "ts": "2026-12-30T13:14:51.094Z",
  "current": "",
  "busy": false,
  "free_gb": 40,
  "blender_procs": 0,
- "cpu": 4,
- "gpu": 0,
- "mem_free_pct": 79,
- "progress": null,
  "done": [
   "2774-fetch-ref",
   "2773-blender-check",
@@ -102,10 +97,5 @@
    "at": "2026-11-23T13:35:01.022Z"
   },
   "updated": "2026-11-23T13:35:01.022Z"
- },
- "queue": [
-  "2636-tupper-film1",
-  "2650-ki2-render",
-  "2714-euv-encode"
- ]
+ }
 }
